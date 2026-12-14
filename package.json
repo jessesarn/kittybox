@@ -1,0 +1,9 @@
+{
+  "name": "lr4-alexa-skill",
+  "version": "1.0.0",
+  "main": "index.js",
+  "dependencies": {
+    "ask-sdk-core": "^2.14.0",
+    "amazon-cognito-identity-js": "^6.3.12"
+  }
+}

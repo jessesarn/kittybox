@@ -1,0 +1,21 @@
+{
+  "interactionModel": {
+    "languageModel": {
+      "invocationName": "kitty box",
+      "intents": [
+        { "name": "StatusIntent", "samples": ["status", "what's the status", "how is the litter box", "give me a status report", "is it clean"] },
+        { "name": "StartCleanIntent", "samples": ["clean", "start a clean cycle", "start cleaning", "run a cycle", "clean the box", "scoop the poop"] },
+        { "name": "DrawerLevelIntent", "samples": ["how full is the drawer", "check the drawer", "drawer level", "does the drawer need emptying", "is the drawer full"] },
+        { "name": "LitterLevelIntent", "samples": ["litter level", "how much litter is left", "do I need more litter", "check the litter"] },
+        { "name": "PowerOnIntent", "samples": ["turn on", "power on", "wake up"] },
+        { "name": "PowerOffIntent", "samples": ["turn off", "power off"] },
+        { "name": "AMAZON.HelpIntent", "samples": [] },
+        { "name": "AMAZON.StopIntent", "samples": [] },
+        { "name": "AMAZON.CancelIntent", "samples": [] },
+        { "name": "AMAZON.FallbackIntent", "samples": [] },
+        { "name": "AMAZON.NavigateHomeIntent", "samples": [] }
+      ],
+      "types": []
+    }
+  }
+}
